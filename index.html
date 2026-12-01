@@ -172,4 +172,341 @@
       { id: 7, type: "EtoC", q: "strange", ans: "奇怪的；陌生的", opts: ["困難的", "錯誤的", "仁慈的", "奇怪的；陌生的"], tip: "stranger 為名詞「陌生人」。" },
       { id: 8, type: "EtoC", q: "lawyer", ans: "律師", opts: ["牙醫", "漁夫", "士兵", "律師"], tip: "law (法律) + yer (人)。" },
       { id: 9, type: "EtoC", q: "secretary", ans: "祕書", opts: ["業務員", "老闆", "記者", "祕書"], tip: "注意拼字：sec-re-ta-ry。" },
-      { i
+      { id: 10, type: "EtoC", q: "quarter", ans: "十五分鐘；四分之一", opts: ["一半", "未來", "經歷", "十五分鐘；四分之一"], tip: "時間用法：a quarter past three (三點十五分)。" },
+      { id: 11, type: "EtoC", q: "experience", ans: "經驗", opts: ["形狀", "夢想", "希望", "經驗"], tip: "當「經驗」為不可數名詞；當「經歷」可數。" },
+      { id: 12, type: "EtoC", q: "decide", ans: "決定", opts: ["記得", "相信", "擔心", "決定"], tip: "常用句型：decide to + 原形動詞。" },
+      { id: 13, type: "EtoC", q: "scared", ans: "害怕的", opts: ["空白的", "忙碌的", "著名的", "害怕的"], tip: "常用片語：be scared of... (害怕...)。" },
+      { id: 14, type: "EtoC", q: "however", ans: "然而", opts: ["終於", "很快地", "仍然", "然而"], tip: "副詞，前後常需用逗號或分號隔開。" },
+      { id: 15, type: "EtoC", q: "corner", ans: "轉角；角落", opts: ["地面", "區域", "中心", "轉角；角落"], tip: "問路常考：at the corner of... (在…的轉角)。" },
+      { id: 16, type: "EtoC", q: "sweater", ans: "毛衣", opts: ["襯衫", "裙子", "外套", "毛衣"], tip: "注意不要與 sweet (甜的) 混淆。" },
+      { id: 17, type: "EtoC", q: "traffic", ans: "交通", opts: ["價格", "總數", "時刻", "交通"], tip: "不可數名詞，常用 heavy traffic (交通擁擠)。" },
+      { id: 18, type: "EtoC", q: "scooter", ans: "機車；滑板車", opts: ["捷運", "飛機", "大船", "機車；滑板車"], tip: "交通工具：ride a scooter。" },
+      { id: 19, type: "EtoC", q: "expensive", ans: "昂貴的", opts: ["便宜的", "難看的", "迷路的", "昂貴的"], tip: "修飾「物品」，不可用來修飾 price (價格)。" },
+      { id: 20, type: "EtoC", q: "straight", ans: "直地；直接地", opts: ["沿著", "橫越", "仍然", "直地；直接地"], tip: "問路常用：Go straight for two blocks。" },
+      { id: 21, type: "EtoC", q: "across", ans: "橫越", opts: ["沿著", "在…期間", "經過", "橫越"], tip: "介系詞，常搭配動詞 go/walk across (走過)。" },
+      { id: 22, type: "EtoC", q: "theater", ans: "戲院", opts: ["教堂", "機場", "飯店", "戲院"], tip: "movie theater 電影院。" },
+      { id: 23, type: "EtoC", q: "island", ans: "島嶼", opts: ["山丘", "湖泊", "操場", "島嶼"], tip: "發音注意 s 不發音！" },
+      { id: 24, type: "EtoC", q: "happen", ans: "發生", opts: ["拜訪", "建造", "燃燒", "發生"], tip: "不及物動詞，沒有被動語態！What happened?" },
+      { id: 25, type: "EtoC", q: "famous", ans: "著名的", opts: ["忙碌的", "死掉的", "安靜的", "著名的"], tip: "be famous for... (以…聞名)。" },
+      { id: 26, type: "CtoE", q: "天氣", ans: "weather", opts: ["season", "wind", "cloud", "weather"], tip: "不可數名詞，問天氣：How is the weather?" },
+      { id: 27, type: "CtoE", q: "社團；俱樂部", ans: "club", opts: ["lesson", "subject", "trip", "club"], tip: "例：join a club (加入社團)。" },
+      { id: 28, type: "CtoE", q: "假期", ans: "vacation", opts: ["gift", "fact", "order", "vacation"], tip: "summer vacation 暑假；winter vacation 寒假。" },
+      { id: 29, type: "CtoE", q: "討厭；恨", ans: "hate", opts: ["send", "pull", "hear", "hate"], tip: "hate + to V / V-ing。" },
+      { id: 30, type: "CtoE", q: "困難的", ans: "difficult", opts: ["wrong", "heavy", "magic", "difficult"], tip: "同義字 hard，反義字 easy。" },
+      { id: 31, type: "CtoE", q: "很快地", ans: "soon", opts: ["finally", "still", "just", "soon"], tip: "常見於未來式句子或書信結尾 See you soon!" },
+      { id: 32, type: "CtoE", q: "牙醫", ans: "dentist", opts: ["soldier", "fisherman", "boss", "dentist"], tip: "看牙醫：see a dentist。" },
+      { id: 33, type: "CtoE", q: "抽屜", ans: "drawer", opts: ["button", "window", "factory", "drawer"], tip: "draw (拉) + er。" },
+      { id: 34, type: "CtoE", q: "工廠", ans: "factory", opts: ["country", "future", "shape", "factory"], tip: "複數去 y 加 ies：factories。" },
+      { id: 35, type: "CtoE", q: "打破；損壞", ans: "break", opts: ["leave", "feed", "mop", "break"], tip: "不規則三態：break - broke - broken。" },
+      { id: 36, type: "CtoE", q: "記得；記住", ans: "remember", opts: ["believe", "become", "worry", "remember"], tip: "remember to V (記得要做) vs. remember V-ing (記得做過)。" },
+      { id: 37, type: "CtoE", q: "相信", ans: "believe", opts: ["laugh", "hang", "decide", "believe"], tip: "I believe in you. 我信任你。" },
+      { id: 38, type: "CtoE", q: "終於；最後", ans: "finally", opts: ["however", "while", "past", "finally"], tip: "final + ly 變為副詞。" },
+      { id: 39, type: "CtoE", q: "大自然；本質", ans: "nature", opts: ["city", "pool", "ground", "nature"], tip: "Mother Nature 大自然；natural 自然的。" },
+      { id: 40, type: "CtoE", q: "鴨舌帽", ans: "cap", opts: ["sock", "belt", "tie", "cap"], tip: "baseball cap 棒球帽。" },
+      { id: 41, type: "CtoE", q: "藉口", ans: "excuse", opts: ["circle", "price", "total", "excuse"], tip: "make an excuse 找藉口。" },
+      { id: 42, type: "CtoE", q: "支付", ans: "pay", opts: ["jog", "sail", "surf", "pay"], tip: "pay for... (為…付錢)，過去式 paid。" },
+      { id: 43, type: "CtoE", q: "慢跑", ans: "jog", opts: ["hit", "sail", "pay", "jog"], tip: "過去式與現在分詞須重複字尾：jogged / jogging。" },
+      { id: 44, type: "CtoE", q: "迷路的", ans: "lost", opts: ["ugly", "cheap", "low", "lost"], tip: "get lost 迷路。" },
+      { id: 45, type: "CtoE", q: "便宜的", ans: "cheap", opts: ["expensive", "low", "ugly", "cheap"], tip: "修飾物品便宜，不可修飾 price。" },
+      { id: 46, type: "CtoE", q: "沿著；跟著", ans: "along", opts: ["across", "straight", "still", "along"], tip: "walk along the street 沿著街道走。" },
+      { id: 47, type: "CtoE", q: "機場", ans: "airport", opts: ["station", "supermarket", "church", "airport"], tip: "air (空氣) + port (港口) = 機場。" },
+      { id: 48, type: "CtoE", q: "健行", ans: "hike", opts: ["picnic", "hunt", "roll", "hike"], tip: "go hiking 去健行。" },
+      { id: 49, type: "CtoE", q: "燃燒；燒焦", ans: "burn", opts: ["sell", "fly", "die", "burn"], tip: "過去式可為 burned 或 burnt。" },
+      { id: 50, type: "CtoE", q: "某事；某物", ans: "something", opts: ["anything", "somebody", "everybody", "something"], tip: "形容詞要放在 something 的後面！例：something special。" }
+    ];
+
+    let selectedQuestionCount = 50;
+    let currentQuizList = [];
+    let currentIndex = 0;
+    let score = 0;
+    let wrongAnswers = [];
+    let studentName = "";
+    let isAnsweringLocked = false;
+
+    const screenStart = document.getElementById('screen-start');
+    const screenQuiz = document.getElementById('screen-quiz');
+    const screenResults = document.getElementById('screen-results');
+
+    const modeButtons = document.querySelectorAll('.mode-btn');
+    const btnStart = document.getElementById('btn-start');
+    const btnNext = document.getElementById('btn-next');
+    const btnQuit = document.getElementById('btn-quit');
+    const btnRestart = document.getElementById('btn-restart');
+    const btnShare = document.getElementById('btn-share');
+
+    const currentQNum = document.getElementById('current-q-num');
+    const totalQNum = document.getElementById('total-q-num');
+    const progressBar = document.getElementById('progress-bar');
+    const quizPartIndicator = document.getElementById('quiz-part-indicator');
+    const questionText = document.getElementById('question-text');
+    const qCategory = document.getElementById('q-category');
+    const optionsContainer = document.getElementById('options-container');
+    const feedbackToast = document.getElementById('feedback-toast');
+    const feedbackMsg = document.getElementById('feedback-msg');
+    const scoreCounter = document.getElementById('score-counter');
+
+    function showInPageToast(msg) {
+      const t = document.getElementById('app-toast');
+      if (!t) return;
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      setTimeout(() => {
+        t.classList.add('hidden');
+      }, 2500);
+    }
+
+    modeButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        modeButtons.forEach(b => {
+          b.classList.remove('active', 'border-2', 'border-indigo-600', 'bg-indigo-50', 'text-indigo-700');
+          b.classList.add('border-slate-200');
+        });
+        btn.classList.add('active', 'border-2', 'border-indigo-600', 'bg-indigo-50', 'text-indigo-700');
+        btn.classList.remove('border-slate-200');
+        selectedQuestionCount = parseInt(btn.getAttribute('data-count'), 10);
+      });
+    });
+
+    btnStart.addEventListener('click', () => {
+      studentName = document.getElementById('student-name').value.trim() || "同學";
+      let pool = [...RAW_QUESTIONS];
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+
+      currentQuizList = pool.slice(0, selectedQuestionCount);
+      currentIndex = 0;
+      score = 0;
+      wrongAnswers = [];
+      scoreCounter.textContent = '0';
+      totalQNum.textContent = selectedQuestionCount;
+
+      screenStart.classList.add('hidden');
+      screenQuiz.classList.remove('hidden');
+      screenResults.classList.add('hidden');
+
+      loadQuestion(currentIndex);
+    });
+
+    function loadQuestion(index) {
+      isAnsweringLocked = false;
+      feedbackToast.classList.add('hidden');
+
+      const item = currentQuizList[index];
+      currentQNum.textContent = index + 1;
+
+      const progressPercent = Math.round(((index) / selectedQuestionCount) * 100);
+      progressBar.style.width = progressPercent + '%';
+
+      if (item.type === 'EtoC') {
+        quizPartIndicator.textContent = "第一部分：英選中";
+        quizPartIndicator.className = "text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded";
+        qCategory.textContent = "請選出最相符的中文意思：";
+        questionText.innerHTML = `<span class="text-indigo-900">${item.q}</span>`;
+      } else {
+        quizPartIndicator.textContent = "第二部分：中選英";
+        quizPartIndicator.className = "text-amber-700 bg-amber-50 px-2 py-0.5 rounded";
+        qCategory.textContent = "請選出最相符的英文單字：";
+        questionText.innerHTML = `<span class="text-amber-900">${item.q}</span>`;
+      }
+
+      let shuffledOpts = [...item.opts];
+      for (let i = shuffledOpts.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [shuffledOpts[i], shuffledOpts[j]] = [shuffledOpts[j], shuffledOpts[i]];
+      }
+
+      optionsContainer.innerHTML = '';
+      shuffledOpts.forEach((opt, idx) => {
+        const label = String.fromCharCode(65 + idx);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = "opt-btn w-full text-left p-3.5 sm:p-4 rounded-xl border border-slate-200 hover:border-indigo-400 bg-white hover:bg-slate-50 transition-all font-medium text-slate-800 text-sm sm:text-base flex items-center justify-between group active:scale-[0.99]";
+        btn.innerHTML = `
+          <div class="flex items-center space-x-3">
+            <span class="w-6 h-6 rounded-full bg-slate-100 text-slate-600 text-xs font-bold flex items-center justify-center group-hover:bg-indigo-100 group-hover:text-indigo-700">${label}</span>
+            <span>${opt}</span>
+          </div>
+          <span class="indicator text-sm opacity-0">✓</span>
+        `;
+
+        btn.addEventListener('click', () => handleOptionClick(opt, btn, item));
+        optionsContainer.appendChild(btn);
+      });
+    }
+
+    function handleOptionClick(chosenOpt, chosenBtn, item) {
+      if (isAnsweringLocked) return;
+      isAnsweringLocked = true;
+
+      const isCorrect = (chosenOpt === item.ans);
+      const allOptButtons = optionsContainer.querySelectorAll('.opt-btn');
+
+      if (isCorrect) {
+        score++;
+        scoreCounter.textContent = score;
+        chosenBtn.classList.remove('bg-white', 'border-slate-200');
+        chosenBtn.classList.add('bg-emerald-50', 'border-emerald-500', 'text-emerald-900');
+        chosenBtn.querySelector('.indicator').textContent = '✅ 正確';
+        chosenBtn.querySelector('.indicator').classList.remove('opacity-0');
+        chosenBtn.querySelector('.indicator').classList.add('text-emerald-600', 'font-bold');
+
+        feedbackToast.className = "mt-4 p-3 rounded-xl text-sm font-semibold flex items-center justify-between gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800";
+        feedbackMsg.textContent = "答對了！很棒！🌟";
+      } else {
+        wrongAnswers.push({
+          question: item.q,
+          chosen: chosenOpt,
+          correct: item.ans,
+          tip: item.tip,
+          type: item.type
+        });
+
+        chosenBtn.classList.remove('bg-white', 'border-slate-200');
+        chosenBtn.classList.add('bg-rose-50', 'border-rose-400', 'text-rose-900');
+        chosenBtn.querySelector('.indicator').textContent = '❌';
+        chosenBtn.querySelector('.indicator').classList.remove('opacity-0');
+        chosenBtn.querySelector('.indicator').classList.add('text-rose-600', 'font-bold');
+
+        allOptButtons.forEach(btn => {
+          if (btn.innerText.includes(item.ans)) {
+            btn.classList.add('bg-emerald-50', 'border-emerald-500', 'text-emerald-900');
+            btn.querySelector('.indicator').textContent = '正確答案';
+            btn.querySelector('.indicator').classList.remove('opacity-0');
+            btn.querySelector('.indicator').classList.add('text-emerald-600', 'font-bold');
+          }
+        });
+
+        feedbackToast.className = "mt-4 p-3 rounded-xl text-sm font-semibold flex items-center justify-between gap-2 bg-rose-50 border border-rose-200 text-rose-800";
+        feedbackMsg.innerHTML = `<span>答錯囉！重點提示：${item.tip}</span>`;
+      }
+
+      feedbackToast.classList.remove('hidden');
+
+      if (isCorrect) {
+        setTimeout(() => {
+          if (isAnsweringLocked) advanceNext();
+        }, 1100);
+      }
+    }
+
+    btnNext.addEventListener('click', () => {
+      advanceNext();
+    });
+
+    function advanceNext() {
+      currentIndex++;
+      if (currentIndex < currentQuizList.length) {
+        loadQuestion(currentIndex);
+      } else {
+        showResults();
+      }
+    }
+
+    btnQuit.addEventListener('click', () => {
+      showResults();
+    });
+
+    function showResults() {
+      screenQuiz.classList.add('hidden');
+      screenResults.classList.remove('hidden');
+
+      const scaledScore = Math.round((score / selectedQuestionCount) * 100);
+
+      document.getElementById('final-score').textContent = scaledScore;
+      document.getElementById('result-student').textContent = `${studentName} 的個人測驗成績單`;
+      document.getElementById('stat-total').textContent = selectedQuestionCount;
+      document.getElementById('stat-correct').textContent = score;
+      document.getElementById('stat-wrong').textContent = selectedQuestionCount - score;
+
+      const finalRating = document.getElementById('final-rating');
+      const resultBadge = document.getElementById('result-badge');
+
+      if (scaledScore >= 90) {
+        resultBadge.textContent = '🏆';
+        finalRating.textContent = '精熟級 A++ (會考頂標實力)';
+        finalRating.className = 'mt-2 inline-block px-3 py-1 bg-emerald-100 text-emerald-800 text-xs font-bold rounded-full';
+      } else if (scaledScore >= 80) {
+        resultBadge.textContent = '🌟';
+        finalRating.textContent = '精熟級 A (基礎扎實，少數需複習)';
+        finalRating.className = 'mt-2 inline-block px-3 py-1 bg-blue-100 text-blue-800 text-xs font-bold rounded-full';
+      } else if (scaledScore >= 60) {
+        resultBadge.textContent = '💪';
+        finalRating.textContent = '基礎級 B+ (請加強錯題複習)';
+        finalRating.className = 'mt-2 inline-block px-3 py-1 bg-amber-100 text-amber-800 text-xs font-bold rounded-full';
+      } else {
+        resultBadge.textContent = '🌱';
+        finalRating.textContent = '待加強 C (建議每日 10 分鐘規律打卡)';
+        finalRating.className = 'mt-2 inline-block px-3 py-1 bg-rose-100 text-rose-800 text-xs font-bold rounded-full';
+      }
+
+      const wrongList = document.getElementById('wrong-list');
+      const wrongCountTag = document.getElementById('wrong-count-tag');
+      wrongList.innerHTML = '';
+
+      if (wrongAnswers.length === 0) {
+        wrongCountTag.textContent = "全數答對！太厲害了！";
+        wrongList.innerHTML = `
+          <div class="text-center py-4 bg-emerald-50 rounded-xl border border-emerald-100 text-emerald-700 text-xs font-semibold">
+            🎉 太完美了！本次測驗零失誤，所有單字皆已精熟掌握！
+          </div>
+        `;
+      } else {
+        wrongCountTag.textContent = `共 ${wrongAnswers.length} 題需要加強`;
+        wrongAnswers.forEach((w, i) => {
+          const div = document.createElement('div');
+          div.className = "p-3 bg-slate-50 border border-slate-200 rounded-xl text-xs";
+          div.innerHTML = `
+            <div class="flex justify-between font-bold text-slate-800 mb-1">
+              <span>#${i+1} 題目：<span class="text-indigo-600 font-extrabold text-sm">${w.question}</span></span>
+              <span class="text-emerald-600">正確答案：${w.correct}</span>
+            </div>
+            <div class="text-slate-500 mb-1">你的選擇：<span class="text-rose-500 line-through">${w.chosen}</span></div>
+            <div class="text-slate-600 bg-white p-2 rounded border border-slate-100">💡 記憶考點：${w.tip}</div>
+          `;
+          wrongList.appendChild(div);
+        });
+      }
+    }
+
+    btnRestart.addEventListener('click', () => {
+      screenResults.classList.add('hidden');
+      screenStart.classList.remove('hidden');
+    });
+
+    btnShare.addEventListener('click', () => {
+      const scaledScore = Math.round((score / selectedQuestionCount) * 100);
+      const text = `【元宇宙英語】第5～8回單字測驗成績單
+學生：${studentName}
+得分：${scaledScore} 分
+答對題數：${score} / ${selectedQuestionCount} 題
+測驗評等：${document.getElementById('final-rating').textContent.trim()}`;
+
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).then(() => {
+          showInPageToast("成績已複製到剪貼簿，可直接貼到 LINE 告訴老師或家長喔！");
+        }).catch(() => {
+          fallbackCopyText(text);
+        });
+      } else {
+        fallbackCopyText(text);
+      }
+    });
+
+    function fallbackCopyText(text) {
+      const textArea = document.createElement("textarea");
+      textArea.value = text;
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        showInPageToast("成績已複製到剪貼簿！");
+      } catch (err) {
+        showInPageToast("請手動複製成績！");
+      }
+      document.body.removeChild(textArea);
+    }
+  </script>
+</body>
+</html>
